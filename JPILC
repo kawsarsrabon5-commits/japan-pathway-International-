@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Japan Pathway International</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fff; color: #000; }
+    header { background: #e60012; color: white; padding: 20px; text-align: center; }
+    nav { background: #000; display: flex; justify-content: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; padding: 15px 0; }
+    nav a:hover { color: #e60012; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h1,h2,h3 { color: #e60012; }
+    .services, .courses { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card { border: 1px solid #e60012; border-radius: 10px; padding: 20px; flex: 1 1 250px; }
+    .contact { background: #f4f4f4; padding: 20px; border-radius: 10px; }
+    footer { background: #000; color: white; text-align: center; padding: 15px; }
+    a.button { background: #e60012; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: inline-block; margin-top: 10px; }
+    a.button:hover { background: #99000d; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Japan Pathway International</h1>
+  <p>Your Road to Japan</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#courses">Courses</a>
+  <a href="#fees">Fees</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Japanese Language Classes</h3>
+      <p>JLPT N5/N4 focused language program for students aiming to study in Japan.</p>
+    </div>
+    <div class="card">
+      <h3>Japan Admission Support</h3>
+      <p>Complete guidance on university selection, admission process, and application submission.</p>
+    </div>
+    <div class="card">
+      <h3>Visa Guidance</h3>
+      <p>Step-by-step assistance to secure your student visa for Japan smoothly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>Language Courses</h2>
+  <div class="courses">
+    <div class="card">
+      <h3>N5 Beginner Level</h3>
+      <p>Duration: 4 months</p>
+      <p>Batch Size: 8-10 Students</p>
+      <p>Fee: 15,000 BDT</p>
+      <p>Installment: 2 payments of 8,000 & 7,000 BDT</p>
+      <a href="#contact" class="button">Register Now</a>
+    </div>
+  </div>
+</section>
+
+<section id="fees">
+  <h2>Admission & Packages</h2>
+  <p>Registration Fee: 2,000 BDT (Founding Batch offer)</p>
+  <p>Special Offers: Free study materials, free JLPT mock test, 2-installment payment option.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p>Phone: 070-3777-5250</p>
+    <p>Email: kawsarsrabon5@gmail.com</p>
+    <p>Website: www.japanpathwaybd.com</p>
+    <p>Address: Bogura, Bangladesh</p>
+    <p>WhatsApp: <a href="https://wa.me/8807037775250" target="_blank">Chat Now</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Japan Pathway International. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
